@@ -199,3 +199,51 @@ section[id]{scroll-margin-top:60px}
 @media(prefers-reduced-motion:reduce){
   .frame{animation:none}
 }
+
+/* =========================================================
+   GLASSMORPHISM (hamburger, menu, cards)
+   ========================================================= */
+:root{
+  --glass-blur:14px;
+  --glass-shadow:0 8px 24px rgba(74,51,40,.18);
+}
+
+/* hamburger button */
+.navbar-toggler{
+  background:rgba(250,243,232,.16);
+  border:1px solid rgba(250,243,232,.45);
+  border-radius:12px;
+  -webkit-backdrop-filter:blur(var(--glass-blur));backdrop-filter:blur(var(--glass-blur));
+  box-shadow:var(--glass-shadow);
+  --bs-navbar-toggler-icon-bg:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23faf3e8' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+.navbar-toggler:focus{box-shadow:var(--glass-shadow),0 0 0 .2rem rgba(250,243,232,.25)}
+
+/* mobile dropdown menu */
+@media(max-width:991px){
+  #nav .navbar-collapse{
+    background:rgba(74,51,40,.55);
+    border:1px solid rgba(250,243,232,.25);
+    border-radius:16px;
+    -webkit-backdrop-filter:blur(var(--glass-blur));backdrop-filter:blur(var(--glass-blur));
+    box-shadow:var(--glass-shadow);
+  }
+}
+
+/* testimonial cards */
+.t-card{
+  background:rgba(250,243,232,.16);
+  color:var(--cream);
+  border:1px solid rgba(250,243,232,.4);
+  border-radius:18px;
+  -webkit-backdrop-filter:blur(var(--glass-blur));backdrop-filter:blur(var(--glass-blur));
+  box-shadow:var(--glass-shadow);
+}
+.stars{color:var(--cream)}
+
+/* work photo cards */
+.phone{
+  border:1px solid rgba(255,255,255,.6);
+  box-shadow:var(--glass-shadow);
+  background:rgba(255,255,255,.35);
+}
